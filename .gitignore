@@ -120,3 +120,6 @@ Rplots.pdf
 
 # Playwright MCP page snapshots — tool output, not project state.
 .playwright-mcp/
+
+# Local AI-tool config (contains machine paths); keep out of the public repo
+.mcp.json
