@@ -1,17 +1,23 @@
 # betterdiscord-assets
 
-A small public mirror of the visual assets I use in my personal BetterDiscord setup — wallpapers, SVGs, GIFs, and theme CSS. Hosted here so I can reference them via stable raw GitHub URLs in CSS imports (`@import url(...)`) and `background-image` declarations.
-
-This repo intentionally contains **only** the public-facing assets. Plugin source, build tooling, and internal notes live in a separate private workspace and are not published here.
+My personal BetterDiscord workspace: themes, plugins and the visual assets they use. It is public so
+theme CSS can load images and animated backgrounds from stable raw GitHub URLs (`@import url(...)`,
+`background-image`). It is a hobby project, not maintained for other users.
 
 ## Contents
 
-- **`themes/`** — BetterDiscord theme CSS files plus supporting images, SVGs, and animated backgrounds.
-- **`assets/`** — Standalone image and SVG assets referenced from various configs.
+- **`archive/`** — earlier theme and plugin versions, including the Solo Leveling theme assets
+  (animated backgrounds such as `SLEndingBest-loop.mp4` / `.webp` / `.gif`, banners, masks, SVGs).
+  ⚠️ Files here are loaded by URL from live CSS, so their paths are kept stable.
+- **`undertale/`** — an Undertale-styled theme (`themes/Undertale.theme.css`), its plugins and assets.
+- **`src/`, `plugins/`** — BetterDiscord plugin source.
+- **`scripts/`, `tests/`** — build, sync and test tooling (`sync-to-betterdiscord.sh` copies builds into BetterDiscord).
+- **`assets/`** — standalone images (for example `igris/Igris.svg`).
+- **`docs/`** — design notes, audits and plans written while building the plugins.
 
-## Usage
+## Using an asset
 
-There is no install guide here — this is just a static asset host. If you want to use one of these images in your own BD theme or CSS snippet, link to the raw GitHub URL of the file directly:
+Link to the raw GitHub URL of the file:
 
 ```
 https://raw.githubusercontent.com/matthewqilanthompson/betterdiscord-assets/main/<path-to-file>
